@@ -41,13 +41,13 @@ export const HeaderLogo: FC<HeaderLogoProps> = ({ headerValue }) => {
             {/* {headerValue && pathname === "/" && !popup.valuePhoto && ( */}
                 {headerValue && !popup.valuePhoto && (
                 <div className="box">
-                    <p className="logo__text logo__text_first_line">
-                        {/* ПРО МОФ &#171;Российский фонд мира&#187; */}
+                    {/* <p className="logo__text logo__text_first_line">
+                        ПРО МОФ &#171;Российский фонд мира&#187;
                         Фонд Мира
-                    </p>
+                    </p> */}
                     <p className="logo__text logo__text_second_line">
-                        {/* ПРО МОФ &#171;Российский фонд мира&#187; */}
-                        Пермского Края
+                        ПРО МОФ &#171;Российский фонд мира&#187;
+                        {/* Пермского Края */}
                     </p>
                 </div>
             )}
